@@ -1,0 +1,30 @@
+print("⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛")
+print("⬛CALCULATOR D'IBRAHIM ABEL⬛")
+print("⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛")
+print("⬛ + =addition➕           ⬛")
+print("⬛ - =soustraction➖       ⬛")
+print("⬛ × =multiplication✖️      ⬛")
+print("⬛ ÷ =division➗           ⬛")
+print("⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛")  
+x = input("choisi une operation +,-,×,÷...")
+if x == "+" :
+    print("premier nombre + deuxième nombre ")
+    a = int(input("met le premier nombre"))
+    b = int(input("met le deuxième nombre"))
+    print(" = ",a+b)
+elif  x == "-" :
+    print("premier nombre - deuxième nombre ")
+    a = int(input("met le premier nombre"))
+    b = int(input("met le deuxième nombre"))
+    print(" = ",a-b)
+elif  x == "÷" :
+    print("premier nombre ÷ deuxième nombre ")
+    a = int(input("met le premier nombre"))
+    b = int(input("met le deuxième nombre"))
+    print(" = ",a/b)
+elif  x == "×" :
+    print("premier nombre × deuxième nombre ")
+    a = int(input("met le premier nombre"))
+    b = int(input("met le deuxième nombre"))
+    print(" = ",a*b)
+            
